@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Números</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+        #resultado {
+            margin-top: 20px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Gerador de Números</h1>
+
+    <label>Até qual número?</label><br>
+    <input type="number" id="limite" min="1"><br><br>
+
+    <button onclick="gerarNumeros()">Gerar</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function gerarNumeros() {
+            const limite = document.getElementById("limite").value;
+            const resultado = document.getElementById("resultado");
+
+            resultado.innerHTML = "";
+
+            if (limite <= 0) {
+                resultado.innerHTML = "Digite um número válido!";
+                return;
+            }
+
+            for (let i = 1; i <= limite; i++) {
+                resultado.innerHTML += i + " ";
+            }
+        }
+    </script>
+
+</body>
+</html>

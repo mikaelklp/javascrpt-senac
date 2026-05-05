@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Soma de Valores</title>
+</head>
+<body>
+    
+    <h2>Somar dois valores</h2>
+    <imput type="number" id="valor1" placeholder="Digite o primeiro valor">
+    <imput type="number" id="valor2" placeholder="Digite o segundo valor">
+
+    <br><br>
+    <button onclick="somar()">Somar</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function somar() {
+            let v1 = Number(document.getElementById("valor1").value);
+            let v2 = Number(document.getElementById("valor2").value);
+
+            let soma = v1 + v2;
+
+            document.getElementById("resultado").innerText = "Resultado: " + soma;
+        }
+    </script>
+
+</body>
+</html>

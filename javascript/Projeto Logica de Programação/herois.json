@@ -1,0 +1,22 @@
+[
+  {
+    "nome": "mickey",
+    "classe": "Mago",
+    "nivel": "100",
+    "vidaMaxima": "100",
+    "vidaAtual": "90",
+    "mana": "5000",
+    "ativo": "1",
+    "dataDeCriacao": "2026-04-30T23:29:56.529Z"
+  },
+  {
+    "nome": "jorge",
+    "classe": "Arqueiro",
+    "nivel": "80",
+    "vidaMaxima": "100",
+    "vidaAtual": "90",
+    "mana": "50",
+    "ativo": "1",
+    "dataDeCriacao": "2026-05-04T22:23:11.623Z"
+  }
+]

@@ -1,0 +1,26 @@
+hoje tava chovendo - CONDICAO
+
+IF
+se tava chovendo
+    eu levo guarda chuva
+ELSE IF
+se nao, se sair sol
+    eu nao levo guarda chuva
+
+hoje eu me atrasei - CONDICAO
+
+IF
+se eu nao conseguir pegar o onibus
+    eu vou de iskate
+    ELSE IF
+    se nao, se conseguir
+        vai pegar e ir de onibus
+
+eu tenho 17 anos - CONDICAO
+
+IF
+se a idade for maior de 18
+    pode tirar a habilitacao
+ELSE IF
+se a idade for menor de 18
+    nao pode tirar a habilitacao
